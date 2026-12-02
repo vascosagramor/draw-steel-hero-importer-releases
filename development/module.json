@@ -2,7 +2,7 @@
   "id": "draw-steel-hero-importer",
   "title": "Draw Steel — Hero Importer",
   "description": "Importação assistida de heróis via perfil JSON, compêndios e resolução de Advancements, com validação mecânica.",
-  "version": "0.3.3.1",
+  "version": "0.3.4",
   "authors": [
     {
       "name": "Community utility"
@@ -32,5 +32,5 @@
   ],
   "url": "https://github.com/vascosagramor/draw-steel-hero-importer-releases",
   "manifest": "https://raw.githubusercontent.com/vascosagramor/draw-steel-hero-importer-releases/main/development/module.json",
-  "download": "https://raw.githubusercontent.com/vascosagramor/draw-steel-hero-importer-releases/main/versions/v0.3.3.1/module.zip"
+  "download": "https://raw.githubusercontent.com/vascosagramor/draw-steel-hero-importer-releases/main/versions/v0.3.4/module.zip"
 }
